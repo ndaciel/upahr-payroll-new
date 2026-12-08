@@ -30,12 +30,13 @@ namespace Modules.Payroll
         {
             return app;
         }
-    }
-}
 
-namespace Modules.Payroll.Reporting.IMIP
-{
-    public static class Extensions
-    {
+        public static IConfigurationBuilder AddPayrollKeyStore(
+            this IConfigurationBuilder configuration,
+            string contentRootPath)
+        {
+            // Dummy no-op: modul payroll asli mendaftarkan Always Encrypted key store di sini.
+            return configuration;
+        }
     }
 }
